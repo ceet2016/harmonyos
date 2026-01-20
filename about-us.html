@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 - 鸿蒙网站认证中心</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+            margin: -20px -20px 30px -20px;
+        }
+        
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .content {
+            padding: 20px 0;
+        }
+        
+        h2 {
+            color: #2E7D32;
+            margin: 30px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+        }
+        
+        h3 {
+            color: #4CAF50;
+            margin: 20px 0 10px 0;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .section {
+            margin: 40px 0;
+        }
+        
+        .team-member {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            margin: 15px 0;
+            transition: box-shadow 0.3s;
+        }
+        
+        .team-member:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .member-photo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-size: 2em;
+            color: #4CAF50;
+        }
+        
+        .member-info {
+            flex-grow: 1;
+        }
+        
+        .member-name {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #333;
+        }
+        
+        .member-role {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .contact-info {
+            background: #fff3e0;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #4CAF50;
+            margin: 20px 0;
+        }
+        
+        .contact-item {
+            margin: 10px 0;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-top: 4px solid #4CAF50;
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #2E7D32;
+        }
+        
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            text-align: center;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+            
+            header {
+                padding: 30px 20px;
+                margin: -15px -15px 20px -15px;
+            }
+            
+            h1 {
+                font-size: 2.2em;
+            }
+            
+            .stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .team-member {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .member-photo {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>关于我们</h1>
+            <div class="subtitle">鸿蒙网站认证中心 - 构建可信互联网环境</div>
+        </header>
+        
+        <div class="content">
+            <div class="section">
+                <h2>公司简介</h2>
+                <p>鸿蒙网站认证中心成立于2026年，是一家专注于网站可信度认证和信息安全服务的专业机构。我们致力于通过先进的技术手段和严谨的审核流程，为互联网用户提供权威、可靠的网站认证服务。</p>
+                <p>作为鸿蒙生态的重要组成部分，我们秉承"安全、可信、专业"的理念，为各类网站提供身份验证、安全检测和可信度评估服务，帮助用户识别安全可靠的网站，营造清朗的网络环境。</p>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">已认证网站</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">99.9%</div>
+                    <div class="stat-label">服务可用性</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">技术专家</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">客户服务</div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>我们的使命</h2>
+                <p>在数字化时代，网络安全和个人信息保护变得越来越重要。我们的使命是通过专业的认证服务，帮助用户识别可信网站，防范网络诈骗和恶意攻击，构建一个更加安全、可信的互联网环境。</p>
+                <p>我们相信，通过我们的努力，可以让每一个网民都能享受到更安全的网络服务，让每一家正规网站都能获得应有的信任和认可。</p>
+            </div>
+            
+            <div class="section">
+                <h2>核心价值观</h2>
+                <ul>
+                    <li><strong>专业:</strong> 我们拥有一支经验丰富的技术团队，采用先进的安全检测技术，确保认证的准确性和权威性。</li>
+                    <li><strong>诚信:</strong> 我们坚持公正、客观的原则，对每一家申请认证的网站进行严格审核，确保认证结果的真实可靠。</li>
+                    <li><strong>创新:</strong> 我们不断研发新技术，改进认证流程，为用户提供更便捷、高效的认证服务。</li>
+                    <li><strong>责任:</strong> 我们深知肩负的社会责任，致力于维护网络安全，保护用户权益。</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>服务范围</h2>
+                <p>我们提供全方位的网站认证和安全服务：</p>
+                <ul>
+                    <li><strong>网站身份认证:</strong> 验证网站运营者的身份和资质</li>
+                    <li><strong>安全扫描服务:</strong> 定期对网站进行安全检测，发现潜在威胁</li>
+                    <li><strong>可信度评估:</strong> 综合评估网站的安全性和可信度</li>
+                    <li><strong>认证标识颁发:</strong> 为通过认证的网站颁发认证标识</li>
+                    <li><strong>持续监控:</strong> 对已认证网站进行持续监控和评估</li>
+                    <li><strong>安全咨询服务:</strong> 为企业提供网络安全解决方案</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>技术优势</h2>
+                <p>我们采用业界领先的技术和方法论：</p>
+                <ul>
+                    <li><strong>多重验证机制:</strong> 结合人工审核和自动化检测，确保认证准确性</li>
+                    <li><strong>AI辅助检测:</strong> 运用人工智能技术提升安全检测效率</li>
+                    <li><strong>区块链存证:</strong> 利用区块链技术确保认证信息的不可篡改性</li>
+                    <li><strong>实时监控系统:</strong> 7x24小时监控已认证网站的安全状态</li>
+                    <li><strong>大数据分析:</strong> 基于大数据分析的风险评估模型</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>我们的团队</h2>
+                <p>我们拥有一支高素质的专业团队，成员来自网络安全、信息技术、法律等多个领域：</p>
+                
+                <div class="team-member">
+                    <div class="member-photo">👤</div>
+                    <div class="member-info">
+                        <div class="member-name">张伟</div>
+                        <div class="member-role">首席执行官 - 负责公司整体战略和发展方向</div>
+                        <p>拥有15年互联网行业经验，曾任职于知名网络安全公司，专注于互联网安全领域多年。</p>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">👤</div>
+                    <div class="member-info">
+                        <div class="member-name">李娜</div>
+                        <div class="member-role">首席技术官 - 负责技术研发和安全架构设计</div>
+                        <p>网络安全专家，拥有丰富的安全产品研发经验，持有多个安全技术专利。</p>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">👤</div>
+                    <div class="member-info">
+                        <div class="member-name">王强</div>
+                        <div class="member-role">首席安全官 - 负责安全标准制定和审核流程</div>
+                        <p>资深安全分析师，长期从事网站安全评估工作，熟悉各类安全标准和法规。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>发展历程</h2>
+                <ul>
+                    <li><strong>2024年1月:</strong> 鸿蒙网站认证中心正式成立，获得相关资质认证</li>
+                    <li><strong>2024年7月:</strong> 首个网站认证平台上线，开始提供基础认证服务</li>
+                    <li><strong>2025年2月:</strong> 推出企业级认证服务，扩展服务范围</li>
+                    <li><strong>2025年9月:</strong> 与多家知名企业建立合作关系，认证网站数量突破1000家</li>
+                    <li><strong>2025年12月:</strong> 引入AI技术，提升认证效率和准确性</li>
+                    <li><strong>2026年1月:</strong> 认证网站数量突破5000家，成为行业领先认证机构</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>合作伙伴</h2>
+                <p>我们与多家知名企业和机构建立了合作关系：</p>
+                <ul>
+                    <li>知名网络安全厂商</li>
+                    <li>互联网服务提供商</li>
+                    <li>行业协会和标准化组织</li>
+                    <li>高等院校和科研机构</li>
+                    <li>政府部门和监管机构</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>联系我们</h2>
+                <div class="contact-info">
+                    <div class="contact-item"><strong>地址:</strong> 贵安新区党武街道恒业路交盛明路东南侧</div>
+                    <div class="contact-item"><strong>电话:</strong> 950808 转1</div>
+                    <div class="contact-item"><strong>邮箱:</strong> admin@harmonyos.cyou</div>
+                    <div class="contact-item"><strong>工作时间:</strong> 周一至周五 9:00-18:00</div>
+                </div>
+                
+                <p>如果您对我们的服务有任何疑问或建议，欢迎随时联系我们。我们期待与您合作，共同构建更加安全可信的网络环境。</p>
+                
+                <p>我们始终坚持以客户为中心，以技术创新为驱动，为客户提供最优质的认证服务。感谢您选择鸿蒙网站认证中心！</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 鸿蒙网站认证中心. 保留所有权利.</p>
+        </footer>
+    </div>
+</body>
+</html>
